@@ -8,94 +8,117 @@
 </head>
 <body>
   <nav>
-    <a href="index.html">Home</a>
-    <a class="active" href="resume.html">Resume</a>
-    <a href="biodata.html">Bio-data</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a class="active" href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+    </div>
+    <button id="themeToggle" class="theme-btn" title="Switch Theme">🌙 Dark</button>
   </nav>
 
   <div class="container">
     <div class="page-header">
-  <div>
-    <h1>Pravalika H</h1>
-    <p><b>Student</b></p>
-    <p>
-      Phone: +91 8123195326<br>
-      Email: <a href="mailto:pravalikah98@gmail.com">pravalikah98@gmail.com</a><br>
-      GitHub: <a href="https://github.com/PravalikaH" target="_blank">https://github.com/PravalikaH</a>
-    </p>
+      <div>
+        <h1>Pravalika H</h1>
+        <p class="subtitle"><b>Computer Science &amp; Engineering Student</b></p>
+        <p class="contact-line">
+          Phone: <span class="copyable" data-copy="+91 8123195326" title="Click to copy">+91 8123195326 📋</span><br>
+          Email: <a href="mailto:pravalikah98@gmail.com">pravalikah98@gmail.com</a>
+          <button class="mini-copy copyable" data-copy="pravalikah98@gmail.com" title="Copy email">Copy</button><br>
+          GitHub: <a href="https://github.com/PravalikaH" target="_blank">github.com/PravalikaH</a>
+        </p>
+      </div>
+      <img src="photo.jpg" alt="Pravalika H" class="page-photo" onerror="this.style.display='none'">
+    </div>
+
+    <div class="toolbar">
+      <div class="toolbar-buttons">
+        <a class="btn" href="Pravalika_H_resume.pdf" download>Download PDF</a>
+        <button class="btn" onclick="window.print()">Print</button>
+        <button class="btn" id="expandAll">Expand All</button>
+        <button class="btn" id="collapseAll">Collapse All</button>
+      </div>
+      <input type="text" id="resumeSearch" class="search-box" placeholder="🔍 Filter skills, certifications, education...">
+    </div>
+    <p id="searchStatus" class="search-status"></p>
+
+    <div class="resume-block">
+      <h2 class="toggle">Objective <span class="arrow">▾</span></h2>
+      <div class="section">
+        <p>Reliable intern studying computer science engineering seeks an internship opportunity to expand skills and gain valuable real-world experience.</p>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h2 class="toggle">Education <span class="arrow">▾</span></h2>
+      <div class="section">
+        <table>
+          <tr><th>Qualification</th><th>Institution</th><th>Batch</th><th>CGPA / %</th></tr>
+          <tr><td>B.E. Computer Science Engineering</td><td>Bangalore Institute of Technology, VTU</td><td>2025 - 2028</td><td>7.13 CGPA</td></tr>
+          <tr><td>Diploma in Computer Science and Engineering</td><td>S J (Govt) Polytechnic College</td><td>2022 - 2025</td><td>9.53 CGPA</td></tr>
+          <tr><td>Secondary School Leaving Certificate (SSLC)</td><td>Adichunchanagiri English High School</td><td>2020 - 21</td><td>95.2 %</td></tr>
+        </table>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h2 class="toggle">Experience <span class="arrow">▾</span></h2>
+      <div class="section">
+        <table>
+          <tr><th>Role</th><th>Company</th><th>Duration</th></tr>
+          <tr><td>Tele caller</td><td>ASP Solutions</td><td>07/2021 - 02/2022</td></tr>
+        </table>
+        <ul>
+          <li>Initiated customer conversations to provide detailed information on offered products and services.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h2 class="toggle">Skills <span class="arrow">▾</span></h2>
+      <div class="section tags interactive-tags">
+        <span>Python programming</span>
+        <span>Web Development</span>
+        <span>MySQL</span>
+        <span>Follow-up calls</span>
+        <span>Data entry</span>
+        <span>Complaint handling</span>
+        <span>Tutoring</span>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h2 class="toggle">Certifications <span class="arrow">▾</span></h2>
+      <div class="section">
+        <ul>
+          <li>Samsung Innovation Campus - Artificial Intelligence training (3 months)</li>
+          <li>Networking Basics - CISCO</li>
+          <li>Front-end and Back-end Development using JavaScript and Node.js - DevTown</li>
+          <li>Employability Skills - Wadhwani Foundation</li>
+          <li>Project Management Fundamentals - IBM SkillsBuild</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h2 class="toggle">Languages <span class="arrow">▾</span></h2>
+      <div class="section tags">
+        <span>Kannada</span><span>English</span><span>Telugu</span>
+        <span>Tamil</span><span>Hindi</span>
+      </div>
+    </div>
+
+    <div class="resume-block">
+      <h2 class="toggle">Hobbies <span class="arrow">▾</span></h2>
+      <div class="section tags">
+        <span>Music</span><span>Travel</span><span>Painting</span>
+        <span>Dance</span><span>Art</span>
+      </div>
+    </div>
   </div>
-  <img src="photo.jpg" alt="Pravalika H" class="page-photo" onerror="this.style.display='none'">
-</div>
-    <a class="btn" href="Pravalika_H_resume.pdf" download>Download PDF</a>
-    <button class="btn" onclick="window.print()">Print</button>
-    <button class="btn" id="expandAll">Expand All</button>
-    <button class="btn" id="collapseAll">Collapse All</button>
 
-    <h2 class="toggle">Objective ▾</h2>
-    <div class="section">
-      <p>Reliable intern studying computer science engineering seeks an internship
-      opportunity to expand skills and gain valuable real-world experience.</p>
-    </div>
-
-    <h2 class="toggle">Education ▾</h2>
-    <div class="section">
-      <table>
-        <tr><th>Qualification</th><th>Institution</th><th>Batch</th><th>CGPA / %</th></tr>
-        <tr><td>B.E. Computer Science Engineering</td>
-            <td>Bangalore Institute of Technology, VTU</td><td>2025 - 2028</td><td>7.13 CGPA</td></tr>
-        <tr><td>Diploma in Computer Science and Engineering</td>
-            <td>S J (Govt) Polytechnic College</td><td>2022 - 2025</td><td>9.53 CGPA</td></tr>
-        <tr><td>Secondary School Leaving Certificate (SSLC)</td>
-            <td>Adichunchanagiri English High School</td><td>2020 - 21</td><td>95.2 %</td></tr>
-      </table>
-    </div>
-
-    <h2 class="toggle">Experience ▾</h2>
-    <div class="section">
-      <table>
-        <tr><th>Role</th><th>Company</th><th>Duration</th></tr>
-        <tr><td>Tele caller</td><td>ASP Solutions</td><td>07/2021 - 02/2022</td></tr>
-      </table>
-      <ul>
-        <li>Initiated customer conversations to provide detailed information on
-        offered products and services.</li>
-      </ul>
-    </div>
-
-    <h2 class="toggle">Skills ▾</h2>
-    <div class="section tags">
-      <span>Python programming</span>
-      <span>Web Development</span>
-      <span>MySQL</span>
-      <span>Follow-up calls</span>
-      <span>Data entry</span>
-      <span>Complaint handling</span>
-      <span>Tutoring</span>
-    </div>
-
-    <h2 class="toggle">Certifications ▾</h2>
-    <div class="section">
-      <ul>
-        <li>Samsung Innovation Campus - Artificial Intelligence training (3 months)</li>
-        <li>Networking Basics - CISCO</li>
-        <li>Front-end and Back-end Development using JavaScript and Node.js - DevTown</li>
-        <li>Employability Skills - Wadhwani Foundation</li>
-        <li>Project Management Fundamentals - IBM SkillsBuild</li>
-      </ul>
-    </div>
-
-    <h2 class="toggle">Languages ▾</h2>
-    <div class="section tags">
-      <span>Kannada</span><span>English</span><span>Telugu</span>
-      <span>Tamil</span><span>Hindi</span>
-    </div>
-
-    <h2 class="toggle">Hobbies ▾</h2>
-    <div class="section tags">
-      <span>Music</span><span>Travel</span><span>Painting</span>
-      <span>Dance</span><span>Art</span>
-    </div>
-  </div>
+  <button id="backToTop" class="back-to-top" title="Back to Top">↑</button>
+  <div id="toast" class="toast"></div>
 
   <footer>&copy; <span id="year"></span> Pravalika H | Bangalore Institute of Technology</footer>
 

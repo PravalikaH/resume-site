@@ -8,9 +8,12 @@
 </head>
 <body class="home">
   <nav>
-    <a class="active" href="index.html">Home</a>
-    <a href="resume.html">Resume</a>
-    <a href="biodata.html">Bio-data</a>
+    <div class="nav-links">
+      <a class="active" href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-data</a>
+    </div>
+    <button id="themeToggle" class="theme-btn" title="Switch Theme">🌙 Dark</button>
   </nav>
 
   <main class="hero">
@@ -18,16 +21,16 @@
       <img src="photo.jpg" alt="Pravalika H" class="hero-photo" onerror="this.style.display='none'">
       <p id="greeting" class="hero-greeting"></p>
       <h1>Hi, I am Pravalika H</h1>
-      <p class="hero-sub">Computer Science Engineering Student </p>
+      <p class="hero-sub"><span id="typedRole">Computer Science Engineering Student</span><span class="cursor">|</span></p>
 
-      <div class="tags">
+      <div class="tags interactive-tags">
         <span>Python</span><span>Web Development</span><span>MySQL</span>
         <span>HTML / CSS</span><span>JavaScript</span><span>Tutoring</span>
       </div>
 
       <div class="hero-buttons">
         <a class="btn" href="resume.html">View Resume</a>
-        <a class="btn" href="biodata.html">View Bio-data</a>
+        <a class="btn btn-outline" href="biodata.html">View Bio-data</a>
       </div>
     </div>
   </main>

@@ -3,26 +3,32 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bio-data</title>
+  <title>Bio-data | Pravalika H</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <nav>
-    <a href="index.html">Home</a>
-    <a href="resume.html">Resume</a>
-    <a class="active" href="biodata.html">Bio-data</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a class="active" href="biodata.html">Bio-data</a>
+    </div>
+    <button id="themeToggle" class="theme-btn" title="Switch Theme">🌙 Dark</button>
   </nav>
 
   <div class="container">
-
     <div class="page-header">
       <div>
         <h1>Bio-data</h1>
+        <p class="subtitle"><b>Pravalika H</b></p>
+        <button class="btn" onclick="window.print()">Print Bio-data</button>
       </div>
+      <img src="photo.jpg" alt="Pravalika H" class="page-photo" onerror="this.style.display='none'">
     </div>
 
     <h2>Personal Details</h2>
     <table>
+      <tr><th>Name</th><td>Pravalika H</td></tr>
       <tr><th>Father's Name</th><td>Hemakumar V</td></tr>
       <tr><th>Date of Birth</th><td>09-08-2005</td></tr>
       <tr><th>Nationality</th><td>Indian</td></tr>
@@ -32,9 +38,21 @@
 
     <h2>Contact Details</h2>
     <table>
-      <tr><th>Phone</th><td>+91 8123195326</td></tr>
-      <tr><th>Email</th><td><a href="mailto:pravalikah98@gmail.com">pravalikah98@gmail.com</a></td></tr>
-      <tr><th>GitHub</th><td><a href="https://github.com/PravalikaH" target="_blank">github.com/PravalikaH</a></td></tr>
+      <tr>
+        <th>Phone</th>
+        <td><span class="copyable" data-copy="+91 8123195326" title="Click to copy">+91 8123195326 📋</span></td>
+      </tr>
+      <tr>
+        <th>Email</th>
+        <td>
+          <a href="mailto:pravalikah98@gmail.com">pravalikah98@gmail.com</a>
+          <button class="mini-copy copyable" data-copy="pravalikah98@gmail.com">Copy</button>
+        </td>
+      </tr>
+      <tr>
+        <th>GitHub</th>
+        <td><a href="https://github.com/PravalikaH" target="_blank">github.com/PravalikaH</a></td>
+      </tr>
     </table>
 
     <h2>Academic Details</h2>
@@ -48,10 +66,12 @@
     <table>
       <tr><th>Tele caller</th><td>ASP Solutions (07/2021 - 02/2022)</td></tr>
     </table>
-
   </div>
 
-  <footer>&copy; <span id="year"></span> Bangalore Institute of Technology</footer>
+  <button id="backToTop" class="back-to-top" title="Back to Top">↑</button>
+  <div id="toast" class="toast"></div>
+
+  <footer>&copy; <span id="year"></span> Pravalika H | Bangalore Institute of Technology</footer>
 
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
   <script src="script.js"></script>

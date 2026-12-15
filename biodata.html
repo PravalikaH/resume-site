@@ -7,6 +7,8 @@
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div id="scrollProgress" class="scroll-progress"></div>
+
   <nav>
     <div class="nav-links">
       <a href="index.html">Home</a>
@@ -22,6 +24,7 @@
         <h1>Bio-data</h1>
         <p class="subtitle"><b>Pravalika H</b></p>
         <button class="btn" onclick="window.print()">Print Bio-data</button>
+        <button class="btn" id="verifyBiodata">✓ Verify Declaration</button>
       </div>
       <img src="photo.jpg" alt="Pravalika H" class="page-photo" onerror="this.style.display='none'">
     </div>
@@ -30,7 +33,7 @@
     <table>
       <tr><th>Name</th><td>Pravalika H</td></tr>
       <tr><th>Father's Name</th><td>Hemakumar V</td></tr>
-      <tr><th>Date of Birth</th><td>09-08-2005</td></tr>
+      <tr><th>Date of Birth</th><td>09-08-2005 (<span id="computedAge"></span>)</td></tr>
       <tr><th>Nationality</th><td>Indian</td></tr>
       <tr><th>Languages Known</th><td>Kannada, English, Telugu, Tamil, Hindi</td></tr>
       <tr><th>Hobbies</th><td>Music, Travel, Painting, Dance, Art</td></tr>
@@ -66,6 +69,14 @@
     <table>
       <tr><th>Tele caller</th><td>ASP Solutions (07/2021 - 02/2022)</td></tr>
     </table>
+
+    <div id="declarationCard" class="declaration-card">
+      <p><strong>Declaration:</strong> I hereby declare that the information furnished above is true and correct to the best of my knowledge and belief.</p>
+      <div class="sig-row">
+        <span>Place: Bengaluru</span>
+        <span class="sig-badge">Digitally Signed: <em>Pravalika H</em></span>
+      </div>
+    </div>
   </div>
 
   <button id="backToTop" class="back-to-top" title="Back to Top">↑</button>

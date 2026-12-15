@@ -40,12 +40,49 @@
   </main>
 
   <!-- Interactive Contact Modal -->
+  <!-- Interactive Contact Details Modal -->
   <div id="contactModal" class="modal-backdrop">
     <div class="modal-box">
       <button class="modal-close" id="closeModal">&times;</button>
-      <h2>Send a Quick Message</h2>
-      <p class="modal-sub">Direct inquiry for internships, projects, or tutoring.</p>
-      <form id="contactForm" novalidate>
+      <h2>Contact Details</h2>
+      <p class="modal-sub">Feel free to reach out for internships, projects, or tutoring.</p>
+
+      <div class="contact-card-list">
+        <div class="contact-item">
+          <div>
+            <small>Phone</small>
+            <p><a href="tel:+918123195326">+91 8123195326</a></p>
+          </div>
+          <button class="mini-copy copyable" data-copy="+91 8123195326">Copy</button>
+        </div>
+
+        <div class="contact-item">
+          <div>
+            <small>Email</small>
+            <p><a href="mailto:pravalikah98@gmail.com">pravalikah98@gmail.com</a></p>
+          </div>
+          <button class="mini-copy copyable" data-copy="pravalikah98@gmail.com">Copy</button>
+        </div>
+
+        <div class="contact-item">
+          <div>
+            <small>GitHub</small>
+            <p><a href="https://github.com/PravalikaH" target="_blank">github.com/PravalikaH</a></p>
+          </div>
+          <button class="mini-copy copyable" data-copy="https://github.com/PravalikaH">Copy</button>
+        </div>
+
+        <div class="contact-item">
+          <div>
+            <small>Location</small>
+            <p>Bengaluru, Karnataka, India</p>
+          </div>
+        </div>
+      </div>
+
+      <button type="button" id="toggleMsgForm" class="btn full-btn" style="margin-top: 14px;">✉ Send a Quick Message</button>
+
+      <form id="contactForm" style="display: none; margin-top: 12px;" novalidate>
         <label>Your Name</label>
         <input type="text" id="senderName" placeholder="Enter your name">
         <small class="error-msg" id="nameErr"></small>
@@ -63,7 +100,6 @@
       <div id="formSuccess" class="form-success"></div>
     </div>
   </div>
-
   <footer>&copy; <span id="year"></span> Pravalika H | Bangalore Institute of Technology</footer>
 
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>

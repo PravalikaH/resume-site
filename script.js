@@ -5,15 +5,20 @@ $(document).ready(function () {
   // Greeting (home page)
   var h = new Date().getHours();
   var msg = h < 12 ? "Good Morning!" : h < 17 ? "Good Afternoon!" : "Good Evening!";
-  $("#greeting").text(msg);
+  $("#greeting").text(msg).hide().fadeIn(500);
 
   // Collapsible sections (resume page)
   $(".section").first().show();
   $(".toggle").css("cursor", "pointer").click(function () {
-    $(this).next(".section").slideToggle();
+    $(this).next(".section").slideToggle(250);
   });
 
   // Expand / collapse all buttons
-  $("#expandAll").click(function () { $(".section").slideDown(); });
-  $("#collapseAll").click(function () { $(".section").slideUp(); });
+  $("#expandAll").click(function () {
+    $(".section").slideDown(250);
+  });
+
+  $("#collapseAll").click(function () {
+    $(".section").slideUp(250);
+  });
 });

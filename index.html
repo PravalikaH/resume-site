@@ -3,10 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Pravalika H | Home</title>
+  <title>Pravalika H | Portfolio & Bio-data</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body class="home">
+  <div id="scrollProgress" class="scroll-progress"></div>
+
   <nav>
     <div class="nav-links">
       <a class="active" href="index.html">Home</a>
@@ -16,12 +18,28 @@
     <button id="themeToggle" class="theme-btn" title="Switch Theme">🌙 Dark</button>
   </nav>
 
-  <main class="hero">
+  <main class="hero" id="heroSection">
+    <div class="hero-glow" id="heroGlow"></div>
     <div class="hero-content">
       <img src="photo.jpg" alt="Pravalika H" class="hero-photo" onerror="this.style.display='none'">
       <p id="greeting" class="hero-greeting"></p>
       <h1>Hi, I am Pravalika H</h1>
       <p class="hero-sub"><span id="typedRole">Computer Science Engineering Student</span><span class="cursor">|</span></p>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-num" data-target="9.53" data-decimals="2">0</span>
+          <span class="stat-label">Diploma CGPA</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="5" data-decimals="0">0</span>
+          <span class="stat-label">Certifications</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num" data-target="5" data-decimals="0">0</span>
+          <span class="stat-label">Languages</span>
+        </div>
+      </div>
 
       <div class="tags interactive-tags">
         <span>Python</span><span>Web Development</span><span>MySQL</span>
@@ -31,9 +49,35 @@
       <div class="hero-buttons">
         <a class="btn" href="resume.html">View Resume</a>
         <a class="btn btn-outline" href="biodata.html">View Bio-data</a>
+        <button class="btn btn-outline open-contact">✉ Contact Me</button>
       </div>
     </div>
   </main>
+
+  <!-- Interactive Contact Modal -->
+  <div id="contactModal" class="modal-backdrop">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal">&times;</button>
+      <h2>Send a Quick Message</h2>
+      <p class="modal-sub">Direct inquiry for internships, projects, or tutoring.</p>
+      <form id="contactForm" novalidate>
+        <label>Your Name</label>
+        <input type="text" id="senderName" placeholder="Enter your name">
+        <small class="error-msg" id="nameErr"></small>
+
+        <label>Your Email</label>
+        <input type="email" id="senderEmail" placeholder="you@example.com">
+        <small class="error-msg" id="emailErr"></small>
+
+        <label>Message</label>
+        <textarea id="senderMsg" rows="3" placeholder="Write your message here..."></textarea>
+        <small class="error-msg" id="msgErr"></small>
+
+        <button type="submit" class="btn full-btn">Send Message</button>
+      </form>
+      <div id="formSuccess" class="form-success"></div>
+    </div>
+  </div>
 
   <footer>&copy; <span id="year"></span> Pravalika H | Bangalore Institute of Technology</footer>
 
